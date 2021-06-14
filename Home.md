@@ -54,6 +54,7 @@ Return a book: To return a book to the library which was issued to a member.
 ![actors](https://github.com/sudhirbiswal3/Library-Management-System/blob/main/actors.JPG)
 
 **Class diagram**
+
 Here are the main classes of our Library Management System:
 
 Library: The central part of the organization for which this software has been designed. It has attributes like ‘Name’ to distinguish it from any other libraries and ‘Address’ to describe its location.
